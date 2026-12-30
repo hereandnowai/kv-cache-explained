@@ -1,0 +1,13 @@
+round 1 cache=on  total   2.76 s
+round 1 cache=off total  14.51 s
+round 2 cache=on  total   2.70 s
+round 2 cache=off total  14.24 s
+round 3 cache=on  total   2.84 s
+round 3 cache=off total  14.75 s
+
+prompt tokens 41, new tokens 200
+same answer with and without cache: True
+cache on : median total   2.76 s,  72.6 tokens/s | first token   42.5 ms | tokens 2-21   13.7 ms each | last 20   13.5 ms each
+cache off: median total  14.51 s,  13.8 tokens/s | first token   44.1 ms | tokens 2-21   42.5 ms each | last 20  102.1 ms each
+cache size: 5.90 MB for 240 tokens = 24.0 KB per token
+formula   : 2 x 24 layers x 2 KV heads x 64 head dim x 4 bytes = 24.0 KB per token

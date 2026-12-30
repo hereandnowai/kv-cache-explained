@@ -1,0 +1,19 @@
+A. OUR EXAMPLE, 1 million users a day, busy moment 4x average, half speed, 1 spare
+   pay per token  Google Cloud                     $     27,000 a month
+   pay per token  Azure                            $     45,000 a month
+   pay per token  Claude Sonnet 5.6                $    675,000 a month
+   pay per token  Claude Opus 5.6                  $  1,350,000 a month
+   rent           H200 on demand, AWS              $    277,236 a month   6 servers, used 10% on average
+   rent           H200 reserved 3 years, Azure     $    184,924 a month   6 servers, used 10% on average
+   rent           H200 on demand, Runpod           $    185,362 a month   6 servers, used 10% on average
+   rent           B200 on demand, AWS              $    249,513 a month   3 servers, used 7% on average
+   rent           B200 3-year commitment, Google   $    124,189 a month   3 servers, used 7% on average
+B. HOW BUSY must one server be, day and night, before renting is cheaper than paying per token for the SAME model?
+   H200 on demand, AWS              vs Google Cloud: 101%  vs Azure: 61%
+   H200 reserved 3 years, Azure     vs Google Cloud: 68%  vs Azure: 41%
+   H200 on demand, Runpod           vs Google Cloud: 68%  vs Azure: 41%
+   B200 on demand, AWS              vs Google Cloud: 61%  vs Azure: 37%
+   B200 3-year commitment, Google   vs Google Cloud: 31%  vs Azure: 18%
+C. SERVER FULL day and night: what the same tokens cost, per month
+   H200 on demand, AWS              rent $46,206   per token Google Cloud $45,607, Azure $76,011
+   B200 3-year commitment, Google   rent $41,396   per token Google Cloud $135,456, Azure $225,760

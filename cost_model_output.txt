@@ -1,0 +1,25 @@
+KV cache per active chat (1250 tokens): 48 MiB
+
+1,000 daily users: 5,000 questions/day, peak 0.2/s, 58 output tokens/s
+  active chats at peak ~2, KV cache ~0.1 GiB
+  pay per token, Azure (global): $45/month
+  pay per token, Google Cloud: $27/month
+  own model, 2 single-GPU machines (1 spare): $10,045/month
+  STRESS CASE, 10% of users at the same moment: 100 active, KV cache ~5 GiB, 2 servers
+
+100,000 daily users: 500,000 questions/day, peak 23.1/s, 5,787 output tokens/s
+  active chats at peak ~231, KV cache ~11.0 GiB
+  pay per token, Azure (global): $4,500/month
+  pay per token, Google Cloud: $2,700/month
+  own model, 2 servers (1 spare), AWS p5en.48xlarge: $92,412/month
+  own model, 2 servers (1 spare), Azure ND96isr H200 v5: $123,808/month
+  STRESS CASE, 10% of users at the same moment: 10,000 active, KV cache ~473 GiB, 22 servers
+
+1,000,000 daily users: 5,000,000 questions/day, peak 231.5/s, 57,870 output tokens/s
+  active chats at peak ~2,315, KV cache ~109.5 GiB
+  pay per token, Azure (global): $45,000/month
+  pay per token, Google Cloud: $27,000/month
+  own model, 6 servers (1 spare), AWS p5en.48xlarge: $277,236/month
+  own model, 6 servers (1 spare), Azure ND96isr H200 v5: $371,424/month
+  STRESS CASE, 10% of users at the same moment: 100,000 active, KV cache ~4,731 GiB, 209 servers
+
